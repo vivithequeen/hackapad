@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Seeed_Studio_XIAO_Series")(type "KiCad")(uri "${KIPRJMOD}/OPL_Kicad_Library/Seeed Studio XIAO Series Library/Seeed_Studio_XIAO_Series.kicad_sym")(options "")(descr ""))
+  (lib (name "SSD1306_OLED-0.91-128x32")(type "Legacy")(uri "${KIPRJMOD}/KiCad-SSD1306_OLED-0.91-128x32/SSD1306_OLED-0.91-128x32.lib")(options "")(descr ""))
+  (lib (name "hackapad_library")(type "KiCad")(uri "${KIPRJMOD}/hackapad_library.kicad_sym")(options "")(descr ""))
+)
